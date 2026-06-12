@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* header {
+    background-image: url(./images/platzi.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 300px;
+} */
+
+
+
+header {
+    text-align: center;
+}
+
+header h1 {
+    margin-top: 15px;
+    color: lightgray;
+}
+
+header img {
+    height: 70px;  
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 3em;
+    list-style: none;
+    background-color: rgb(52, 139, 52);
+    padding: 10px;
+    background-color: rgb(70, 67, 67);
+}
+
+ul a {
+    text-decoration: none;
+    color: rgb(114, 116, 117);
+    font-size: 18px;
+    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+
+}
+
+ul a:hover {
+    color: rgb(172, 71, 172);
+}
+
+
+header h1:hover {
+    color: rgb(26, 153, 175);
+}
+
+
+main {
+    padding: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1em ;
+    margin-top: 5px;
+    flex-wrap: wrap;
+    background-color: rgb(212, 198, 198);
+}
+
+article {
+    margin-bottom: 10px;
+    border: solid gray 2px;
+    border-radius: 5px;
+    font-family: 'Inter', sans-serif;
+    background-color: plum;
+}
+
+article p {
+    margin: 18px;
+    padding: 5px;
+   color: gray;
+}
+
+
+
+h2 {
+    font-family: 'Inter', sans-serif;
+    text-align: center;
+    margin-top: 15px;
+    color: gray;
+}
+
+
+
+article p:hover {
+    margin: 18px;
+    padding: 5px;
+    color: rgb(182, 77, 94);
+}
+
+
+article:hover {
+    border: solid darkorchid 3px;
+}
+
+h2:hover {
+    color: rgb(212, 100, 119);
+}
+
+footer {
+    background-color: rgb(31, 29, 29);
+    padding: 5em;
+}
+
+footer li{
+    color: white;
+    font-family: 'Inter', sans-serif;
+    list-style: none;
+}
+
+
+footer ul {
+    display: flex;
+    justify-content: center;
+    gap: 2.5em;
+    align-items: center;
+}

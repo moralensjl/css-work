@@ -1,0 +1,94 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    /* background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                      url("./images/sea.jpg"); */
+    background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+    url(./images/dark-blue.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+
+header {
+    background-image: url(./images/sea.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 300px;
+    padding: 15px;
+}
+
+header img {
+    height: 500px;
+}
+
+.title-header {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    font-size: 45px;
+    color: lightgreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+h1 {
+    color: rgba(93, 211, 93, 0.8);
+}
+
+nav {
+    background-color: rgb(14, 196, 196);
+    padding: 11.7px;
+    
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 3.5em;
+}
+
+li {
+    list-style: none;
+    
+}
+
+a {
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: rgb(78, 76, 76);
+}
+
+
+.image-container img{
+    height: 200px;
+    border-radius: 5px;
+}
+
+.main-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+    margin-top: 3.8em;
+    gap: 1.5em;
+}
+
+.image-container img:hover {
+    border: rgb(14, 196, 196) solid 2.5px;
+    transition: 1s;
+}
+
+/* 2026-04 Security Update (KB5083769) (26200.8246) */

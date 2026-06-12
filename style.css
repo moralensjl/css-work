@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-image: url(./images/nest-js-logo.png);
+    background-size: cover; /* 🔥 llena todo el ancho */
+    background-position: center; /* centra la imagen */
+    background-repeat: no-repeat;
+    height: 300px;
+}
+
+header h1 {
+    color: rgb(238, 48, 79);
+    text-align: center;
+    margin-top: 15px;
+}
+
+header img {
+    height: 100px;
+}
+
+nav {
+    background-color: rgb(238, 48, 79);
+    padding: 10px;
+    
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 3em;
+}
+
+ul a {
+    text-decoration: none;
+    color: rgb(189, 186, 186);
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
